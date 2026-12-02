@@ -49,9 +49,9 @@ Since graduating, I've worked on a startup team developing business management s
 
 <!-- PROJECTS -->
 
-## 🌸 Featured Projects
 
-<table>
+
+<!-- <table>
   <tr>
     <td width="50%" align="center">
       <h3>Alexandria Virtual Patient Simulation Platform</h3>
@@ -65,9 +65,10 @@ Since graduating, I've worked on a startup team developing business management s
 <img src="https://skillicons.dev/icons?i=nextjs,ts,materialui,nodejs,express,socket,three,postgres,docker,githubactions,playwright,vitest&perline=7" alt="Tech stack" />
 
 ![Three.js](https://img.shields.io/badge/Three.js-0F172A?style=flat&logo=threedotjs&logoColor=FF9EBB)
-![Socket.io](https://img.shields.io/badge/Socket.io-0F172A?style=flat&logo=socketdotio&logoColor=FF9EBB)
+![Socket.io](https://img.shields.io/badge/Socket.io-0F172A?style=flat&logo=socketdotio&logoColor=FF9EBB) -->
 
-<br><br>
+<!-- <br><br> -->
+
 
 <!-- <a href="https://github.com/ehhurst/alexandria-virtual-patient">Repo →</a> -->
 
