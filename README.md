@@ -69,9 +69,9 @@ Since graduating, I've worked on a startup team developing business management s
 
 <br><br>
 
-<a href="https://github.com/ehhurst/alexandria-virtual-patient">Repo →</a>
+<!-- <a href="https://github.com/ehhurst/alexandria-virtual-patient">Repo →</a> -->
 
-</td>
+<!-- </td>
 
 <td width="50%" align="center">
 
@@ -120,9 +120,9 @@ Since graduating, I've worked on a startup team developing business management s
 
 </td>
 
-<td width="50%" align="center">
+<td width="50%" align="center"> -->
 
-<h3>MCAT App</h3>
+<!-- <h3>MCAT App</h3>
 
 <a href="https://github.com/ehhurst/mcat-app">
 <img src="images/tellmyprof.png" width="420" alt="MCAT App Demo Coming Soon" />
@@ -140,7 +140,7 @@ Since graduating, I've worked on a startup team developing business management s
 
 <a href="https://github.com/ehhurst/mcat-app">Repo →</a>
 
-</td>
+</td> -->
   </tr>
 </table>
 
