@@ -1,7 +1,7 @@
 <!-- INTRO -->
 <p>
   <img align="right"
-  src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=30&pause=1200&color=FF9EBB&center=true&vCenter=true&width=1000&lines=%F0%9F%91%8B+Hi,+I'm+Emily!"
+  src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=30&pause=1200&color=7E57C2&center=true&vCenter=true&width=1000&lines=%F0%9F%91%8B+Hi,+I'm+Emily!"
   alt="👋 Hi, I'm Emily!" />
   
 </p>
@@ -10,7 +10,7 @@
   I am a Computer Scientist and Undergraduate Academic Advisor in the Computer Science department @ Virginia Tech. My background spans neuroscience, healthcare, behavioral health, and computer science. I completed my Master of Engineering in Computer Science at Virginia Tech in Spring 2026, and my current interests focus on improving how we integrate AI/ML into educational spaces to best support student academic, social, and professional development. 
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=ehhurst&theme=transparent&hide_border=true&ring=FF9EBB&fire=FF9EBB&currStreakLabel=FF9EBB&sideLabels=FFC3D6&currStreakNum=FFC3D6&sideNums=FFC3D6&dates=FFC3D6" />
+  <img src="https://streak-stats.demolab.com?user=ehhurst&theme=transparent&hide_border=true&ring=9575CD&fire=7E57C2&currStreakLabel=7E57C2&sideLabels=7E57C2&currStreakNum=7E57C2&sideNums=7E57C2&dates=7E57C2" />
 </p>
 
 
