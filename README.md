@@ -16,12 +16,12 @@
 
 <!--
 As generative AI technologies and chatbots have become widely accessible and integrated into students’ daily routines, many existing technologies now interrupt, replace, or take over processes that once supported student development. Higher education now faces new challenges in adapting pedagogy to support students’ evolving needs and expectations in response to these technologies. We have a responsibility to design technologies that align with student expectations and needs while developing new ways to support the skills being left behind in the cohort of students who have grown up alongside GenAI. 
--->
+
 
 I'm interested in exploring how AI/ML can be integrated in ubiquitous, unobtrusive ways that naturally facilitate learning, critical thinking, and skills associated with the hidden curriculum of higher education. I want to develop technology that supports students through their educational experiences while preserving opportunities for independent thinking, problem-solving, interpersonal relationship building, and personal growth. I'm interested in how technology can better support the academic, social, and professional development of future computer scientists.
 
 
-<!--
+
 ## 🌸 Background
 My interest in computer science began in healthcare while working as a medical scribe in the Emergency Department at Roanoke Memorial Hospital, one of the largest hospitals in Virginia, serving Roanoke, Southwest Virginia, and parts of West Virginia and North Carolina. During my time as a scribe, I noticed inefficiencies in my team's documentation practices. To improve efficiency and reduce repetition and unnecessary data entry, I learned the health record software. Eventually, I developed note templates using logic-based SmartPhrases that automatically pulled real-time patient data into documentation, which ultimately cut the time our team spent on documentation by more than 50%. As a result, I was later tasked with redoing documentation and clinical workflows to restructure the psychiatric unit of the emergency department. I gained my first exposure to building a product alongside a client, writing technical documentation, working with hospital administrators, and ultimately rolling out the new workflow and training clinical staff. My work contributed to the start of a new hospital program, the Comprehensive Emergency Psychiatric Evaluation Program (CPEP), and that experience led me to shift my path and pursue computer science. 
 -->
